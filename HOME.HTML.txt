@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KING OF GOD | Luxury Chain Bag Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo">KING OF GOD</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Produk</a>
+            <a href="#">Brand</a>
+            <a href="#">Tentang</a>
+            <a href="#">Kontak</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-text fade-in">
+            <h1 class="judul-home slide-down">WELCOME TO KING OF GOD</h1>
+            <p class="slide-up">Toko Chain Bag Branded Premium dari Brand Ternama Dunia.</p>
+            <a href="#" class="btn slide-up">Belanja Sekarang</a>
+        </div>
+    </section>
+
+    <!-- KOLEKSI -->
+    <section class="koleksi fade-in">
+        <h2 class="judul-section">Koleksi Terbaru</h2>
+
+        <div class="produk-container">
+
+            <div class="produk-card zoom">
+                <img src="https://via.placeholder.com/300x350" alt="Bag">
+                <h3>Chanel Classic Flap</h3>
+                <p class="price">Rp 58.000.000</p>
+                <button>Detail</button>
+            </div>
+
+            <div class="produk-card zoom">
+                <img src="https://via.placeholder.com/300x350" alt="Bag">
+                <h3>Louis Vuitton Twist MM</h3>
+                <p class="price">Rp 47.000.000</p>
+                <button>Detail</button>
+            </div>
+
+            <div class="produk-card zoom">
+                <img src="https://via.placeholder.com/300x350" alt="Bag">
+                <h3>Dior Caro Bag</h3>
+                <p class="price">Rp 52.000.000</p>
+                <button>Detail</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 KING OF GOD – Luxury Bag Store</p>
+    </footer>
+
+</body>
+</html>
